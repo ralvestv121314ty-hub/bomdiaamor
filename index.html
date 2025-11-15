@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Bom dia, amor ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        body {
+            background-image: url("https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3"); /* substitua pela sua foto se quiser */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            cursor: pointer; /* indica que pode clicar para música */
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 50px 20px;
+        }
+
+        .box {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 25px;
+            border-radius: 20px;
+            max-width: 90%;
+            width: 100%;
+            box-sizing: border-box;
+            overflow-y: auto;
+            max-height: 80vh;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+
+        @media (min-width: 600px) {
+            h1 { font-size: 2.8rem; }
+            p { font-size: 1.2rem; line-height: 1.8; }
+            .box { padding: 30px 40px; max-width: 800px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Música de fundo -->
+    <audio id="myAudio" loop>
+        <source src="Lana Del Rey - Love [3-NTv0CdFCk].mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <div class="container">
+        <div class="box">
+            <h1>Bom dia, amor ❤️</h1>
+            <p>
+Hoje eu acordei com o coração cheio de você.  
+Não apenas pensando em você, mas <strong>sentindo você</strong> — aqui dentro, tão forte, tão presente, tão parte de mim que parece que meu peito só existe porque guarda o seu nome.
+
+Sabe, às vezes eu me pego imaginando como seria minha vida sem você…  
+E a verdade é que eu não consigo.  
+Porque tudo ganhou significado desde que você entrou no meu mundo.  
+Você mudou minhas cores, meu ritmo, meu jeito de sentir.  
+Você me mostrou uma forma de amor que eu nunca tinha vivido: aquela que acalma, que completa, que faz falta até quando está perto.
+
+E hoje, antes mesmo de abrir os olhos, eu senti vontade de te agradecer.  
+Agradecer por existir.  
+Por ser essa luz tão doce que toca tudo em mim.  
+Por ser essa pessoa que me faz querer ser melhor — não por obrigação, mas porque você desperta, em mim, uma vontade linda de fazer dar certo, de cuidar, de ficar, de amar sem medo.
+
+Amor… você não tem ideia do tamanho do impacto que tem na minha vida.  
+Você não é só alguém que eu amo.  
+Você é <strong>meu lar</strong>.  
+Meu refúgio.  
+Meu respiro depois de um dia difícil.  
+A paz que eu encontro quando fecho os olhos.  
+O abraço que mesmo à distância eu sinto.  
+O sorriso que mora no meu peito mesmo quando tudo parece confuso.
+
+E eu te amo.  
+Te amo muito.  
+Te amo com uma intensidade que às vezes assusta — mas que ao mesmo tempo me traz uma calma tão bonita, porque amar você é a coisa mais certa que eu já senti.  
+Você é aquele tipo de amor que faz o mundo parar por um segundo.  
+Aquele amor que dá sentido ao amanhecer.  
+Aquele amor que eu quero cuidar todos os dias, com carinho, com paciência, com verdade.
+
+Hoje, eu só quero que você comece o dia sabendo que <strong>existe alguém que te ama tão profundamente que, se pudesse, colocaria o mundo inteiro entre suas mãos só pra te ver feliz</strong>.  
+Que você é preciosa.  
+Que você é única.  
+Que você é o meu melhor detalhe.
+
+Que seu dia seja leve, amor.  
+E que, em cada momento, você sinta o quanto é amada — porque você é.  
+Mais do que imagina.  
+Mais do que eu consigo escrever.  
+Mais do que minhas palavras permitem mostrar.
+
+Bom dia, amor.  
+Eu te amo.  
+Te amo muito. 💖✨
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById("myAudio");
+        let tocou = false;
+
+        // toca a música ao clicar em qualquer lugar da página
+        document.body.addEventListener("click", () => {
+            if (!tocou) {
+                audio.play();
+                tocou = true;
+            }
+        });
+    </script>
+
+</body>
+</html>
